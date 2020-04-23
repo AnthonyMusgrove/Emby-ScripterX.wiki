@@ -1,6 +1,4 @@
-
-**Windows Based Emby Server Installation + Scripter-X
-**
+<b>Windows Based Emby Server Installation + Scripter-X</b>
 
 Let's check out a basic setup for Windows;
 
