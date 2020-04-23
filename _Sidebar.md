@@ -5,7 +5,7 @@
 
 ## Scripting
 ### Windows
-* [Start Here](https://github.com/AnthonyMusgrove/Emby-ScripterX/wiki/Start-Here-Windows)
+* [Start Here](https://github.com/AnthonyMusgrove/Emby-ScripterX/wiki/Start-Here---Windows)
 * [Batch Files](https://github.com/AnthonyMusgrove/Emby-ScripterX/wiki/Batch-Files)
 * [Powershell](https://github.com/AnthonyMusgrove/Emby-ScripterX/wiki/Powershell)
 * [Custom EXE](https://github.com/AnthonyMusgrove/Emby-ScripterX/wiki/Custom-EXE)
