@@ -5,13 +5,13 @@
 
 ## Scripting
 ### Windows
-* [Start Here](https://github.com/AnthonyMusgrove/Emby-ScripterX/Start-Here-Windows)
-* [Batch Files](https://github.com/AnthonyMusgrove/Emby-ScripterX/Batch-Files)
-* [Powershell](https://github.com/AnthonyMusgrove/Emby-ScripterX/Powershell)
-* [Custom EXE](https://github.com/AnthonyMusgrove/Emby-ScripterX/Custom-EXE)
+* [Start Here](https://github.com/AnthonyMusgrove/Emby-ScripterX/wiki/Start-Here-Windows)
+* [Batch Files](https://github.com/AnthonyMusgrove/Emby-ScripterX/wiki/Batch-Files)
+* [Powershell](https://github.com/AnthonyMusgrove/Emby-ScripterX/wiki/Powershell)
+* [Custom EXE](https://github.com/AnthonyMusgrove/Emby-ScripterX/wiki/Custom-EXE)
 
 ### Linux
-* [Start Here](https://github.com/AnthonyMusgrove/Emby-ScripterX/Start-Here-Linux)
-* [Bash](https://github.com/AnthonyMusgrove/Emby-ScripterX/Bash-Files)
+* [Start Here](https://github.com/AnthonyMusgrove/Emby-ScripterX/wiki/Start-Here-Linux)
+* [Bash](https://github.com/AnthonyMusgrove/Emby-ScripterX/wiki/Bash-Files)
 
 ### OSX
