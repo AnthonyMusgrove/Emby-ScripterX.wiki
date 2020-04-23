@@ -1,6 +1,6 @@
-#### Let's get started.
+### Let's get started.
 
-##### Installing via Emby Server Dashboard (recommended)
+#### Installing via Emby Server Dashboard (recommended)
 
 Installation is simple - open your Emby Server Dashboard and scroll down to 'Plugins';
 
@@ -16,7 +16,7 @@ When the installation is complete, go back to your Server Dashboard Home, and re
 
 <br/><hr><br/>
 
-###### Manual Installation
+#### Manual Installation
 
 Downloading and installing an Emby Plugin is very easy, streamlined process.  First step though is to grab a copy of Emby-Scripter X, which you'll find [here](https://github.com/AnthonyMusgrove/Emby-ScripterX).  
 
