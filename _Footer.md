@@ -1,0 +1,1 @@
+[Scripter-X Website](https://emby-scripterx.info) | © 2020 Emby Scripter-X
