@@ -4,15 +4,15 @@
 
 Installation is simple - open your Emby Server Dashboard and scroll down to 'Plugins';
 
-Click the 'Catalogue' tab.
+- Click the 'Catalogue' tab.
 
-Scroll down to the 'General' section of the Plugin Catalog.
+- Scroll down to the 'General' section of the Plugin Catalog.
 
-Scroll until you find 'Emby Scripter-X' plugin, and select it.
+- Scroll until you find 'Emby Scripter-X' plugin, and select it.
 
-Scroll down to the 'Install' button, and click it.
+- Scroll down to the 'Install' button, and click it.
 
-When the installation is complete, go back to your Server Dashboard Home, and restart your Emby Server.
+*When the installation is complete, go back to your Server Dashboard Home, and restart your Emby Server.*
 
 <br/><hr><br/>
 
